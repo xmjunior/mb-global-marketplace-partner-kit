@@ -1,0 +1,31 @@
+# 03 — Preguntas Frecuentes para Afiliados, Distribuidores y Compradores (ES / EN / PT-BR)
+
+## 1. ¿Tiene coste unirse al programa? / Is it free to join? / É gratuito participar?
+- **ES:** No. El alta es gratuita (`0 EUR`), autónoma y sin reuniones obligatorias.
+- **EN:** No. Applying is free (`€0`), self-service, and requires no mandatory meetings.
+- **PT-BR:** Não. A inscrição é gratuita (`€0`), autônoma e sem reuniões obrigatórias.
+
+## 2. ¿La aprobación es automática? / Is approval automatic? / A aprovação é automática?
+- **ES:** No. Cada solicitud se revisa manualmente (identidad, canal y prevención de fraude). Prohibidas autocompras y pedidos simulados.
+- **EN:** No. Every application is manually reviewed (identity, channel fit, fraud prevention). Self-purchases and simulated orders are strictly prohibited.
+- **PT-BR:** Não. Cada solicitação passa por revisão manual (identidade, canal e antifraude). Autocompras e pedidos simulados são proibidos.
+
+## 3. ¿Cómo se evitan comisiones duplicadas entre canales? / How are double commissions prevented?
+- **ES:** Operan tres vías independientes (**Payhip Affiliates**, **hub unificado Stripe + Payhip** y **Gumroad Affiliates**). Cada pedido se atribuye y liquida en una sola vía autorizada (retención de 30 días, liquidación manual Net-30 por PayPal).
+- **EN:** Three independent systems operate (**Payhip Affiliates**, **unified Stripe + Payhip hub**, and **Gumroad Affiliates**). Each order is attributed and settled through a single authorized path (30-day hold, manual Net-30 PayPal payout).
+- **PT-BR:** Três sistemas independentes operam (**Payhip Affiliates**, **hub unificado Stripe + Payhip** e **Gumroad Affiliates**). Cada pedido é atribuído e liquidado em uma única via autorizada (retenção de 30 dias, pagamento manual Net-30 via PayPal).
+
+## 4. ¿Por qué Windows puede mostrar aviso de editor desconocido? / Why might Windows show an unknown publisher warning?
+- **ES:** Los binarios actuales están en estado Authenticode `NotSigned`. Para clientes corporativos se recomienda comprobar el hash SHA-256 oficial antes de la instalación; no ocultamos esta condición técnica.
+- **EN:** Current installers are Authenticode `NotSigned`. Enterprise buyers can verify the published SHA-256 checksum prior to installation; we disclose this transparently.
+- **PT-BR:** Os instaladores atuais estão em estado Authenticode `NotSigned`. Clientes corporativos podem validar o hash SHA-256 oficial antes da instalação.
+
+## 5. ¿Cómo funciona la licencia? / How does licensing work?
+- **ES:** Licencia offline firmada criptográficamente con **Ed25519**, emitida automáticamente tras la confirmación efectiva del pago. Los afiliados no emiten licencias ni representan contractualmente al proveedor.
+- **EN:** Offline cryptographically signed **Ed25519** license, issued automatically upon verified payment confirmation. Affiliates cannot issue licenses or contractually represent the vendor.
+- **PT-BR:** Licença offline assinada criptograficamente com **Ed25519**, emitida automaticamente após confirmação efetiva do pagamento. Afiliados não emitem licenças nem representam contratualmente o fornecedor.
+
+## 6. ¿Qué ocurre con devoluciones y chargebacks? / Refunds & chargebacks?
+- **ES:** La comisión se calcula exclusivamente sobre ventas netas cobradas (sin IVA); devoluciones, cancelaciones y contracargos se descuentan antes de liquidar.
+- **EN:** Commissions are calculated strictly on eligible net collected sales (excl. VAT); refunds, cancellations, and chargebacks are deducted prior to settlement.
+- **PT-BR:** Comissões são calculadas exclusivamente sobre vendas líquidas recebidas (sem IVA); reembolsos, cancelamentos e estornos são descontados antes da liquidação.
