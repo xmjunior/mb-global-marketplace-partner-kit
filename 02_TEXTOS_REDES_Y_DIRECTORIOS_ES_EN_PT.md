@@ -9,7 +9,7 @@
 > - **30% standard commission** on eligible net collected sales (excl. VAT, less refunds/chargebacks)
 > - 4 live Windows x64 enterprise suites (€499–€34,000 → €149.70–€10,200 per qualifying sale)
 > - Offline Ed25519 licensing · free trilingual sample PDF/XLSX reports (EN/ES/PT-BR)
-> - Free self-service application (no meetings required; manual approval; Net-30 PayPal payout)
+> - Free self-service application (no meetings required; manual approval; Stripe/Payhip Net-30 PayPal by Vendor · Gumroad paid directly by Gumroad)
 >
 > Details & application: `https://mb-global-marketplace-commercial.pages.dev/afiliados.html?lang=en`
 
@@ -18,7 +18,7 @@
 > - **30 % estándar** sobre ventas netas elegibles (sin IVA, menos devoluciones)
 > - 4 suites empresariales para Windows x64 (€499–€34.000 → €149,70–€10.200 por venta válida)
 > - Licenciamiento offline Ed25519 y muestras PDF/XLSX en ES/EN/PT-BR
-> - Alta gratuita y autónoma sin reuniones obligatorias (aprobación manual; liquidación Net-30 por PayPal)
+> - Alta gratuita y autónoma sin reuniones obligatorias (aprobación manual; Stripe/Payhip Net-30 vía PayPal · Gumroad pago directo por Gumroad)
 >
 > Condiciones y alta: `https://mb-global-marketplace-commercial.pages.dev/afiliados.html`
 
@@ -27,7 +27,7 @@
 > - **30 % padrão** sobre vendas líquidas elegíveis (sem IVA, descontados reembolsos)
 > - 4 suítes empresariais para Windows x64 (€499–€34.000 → €149,70–€10.200 por venda qualificada)
 > - Licenciamento offline Ed25519 e amostras PDF/XLSX em PT-BR/ES/EN
-> - Inscrição gratuita e autônoma sem reuniões obrigatórias (aprovação manual; pagamento Net-30 via PayPal)
+> - Inscrição gratuita e autônoma sem reuniões obrigatórias (aprovação manual; Stripe/Payhip Net-30 via PayPal · Gumroad pago diretamente pelo Gumroad)
 >
 > Regras e cadastro: `https://mb-global-marketplace-commercial.pages.dev/afiliados.html?lang=pt`
 
@@ -40,7 +40,7 @@
 - **Program Name:** `Mario Belmonte Consulting Group — MB Global Marketplace`
 - **Category:** B2B Software / Enterprise / Cybersecurity / Accessibility / Compliance / ESG
 - **Commission:** `30% standard on eligible net collected sales (excluding VAT, less refunds and chargebacks); one-time per qualifying license purchase.`
-- **Cookie / Attribution:** `30 days last-click (Payhip); Stripe via client_reference_id; native Gumroad tracking.`
-- **Payout:** `Net-30 via PayPal (manual payout after human approval and delivery verification).`
+- **Cookie / Attribution:** `30 days last-click on Stripe (mb_aff_ref -> client_reference_id) and Payhip (monthly report reconciliation); native Gumroad tracking on Gumroad.`
+- **Payout:** `Stripe & Payhip: Net-30 via PayPal by Vendor after delivery verification and deductions (Payhip does not pay directly). Gumroad: paid directly by Gumroad under Gumroad's native payout schedule.`
 - **Approval:** `Manual approval (no automatic approval). Self-service online signup without meetings. No upfront fee.`
 - **Contact:** `mario@mariobelmonte.es`
