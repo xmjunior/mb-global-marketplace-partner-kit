@@ -11,9 +11,9 @@
 - **PT-BR:** Não. Cada solicitação passa por revisão manual (identidade, canal e antifraude). Autocompras e pedidos simulados são proibidos.
 
 ## 3. ¿Cómo se evitan comisiones duplicadas entre canales? / How are double commissions prevented?
-- **ES:** Operan tres vías independientes (**Payhip Affiliates**, **hub unificado Stripe + Payhip** y **Gumroad Affiliates**). Cada pedido se atribuye y liquida en una sola vía autorizada (retención de 30 días, liquidación manual Net-30 por PayPal).
-- **EN:** Three independent systems operate (**Payhip Affiliates**, **unified Stripe + Payhip hub**, and **Gumroad Affiliates**). Each order is attributed and settled through a single authorized path (30-day hold, manual Net-30 PayPal payout).
-- **PT-BR:** Três sistemas independentes operam (**Payhip Affiliates**, **hub unificado Stripe + Payhip** e **Gumroad Affiliates**). Cada pedido é atribuído e liquidado em uma única via autorizada (retenção de 30 dias, pagamento manual Net-30 via PayPal).
+- **ES:** Operan tres vías independientes (**Payhip Affiliates**, **hub unificado Stripe + Payhip** y **Gumroad Affiliates**). Cada pedido se atribuye y liquida en una sola vía autorizada (Stripe y Payhip: atribución 30 días último clic y liquidación manual Net-30 vía PayPal por el Proveedor; Gumroad: seguimiento y pago directo por Gumroad conforme a sus términos nativos).
+- **EN:** Three independent systems operate (**Payhip Affiliates**, **unified Stripe + Payhip hub**, and **Gumroad Affiliates**). Each order is attributed and settled through a single authorized path (Stripe & Payhip: 30-day last-click attribution and manual Net-30 PayPal payout by Vendor; Gumroad: native tracking and direct payout by Gumroad under Gumroad terms).
+- **PT-BR:** Três sistemas independentes operam (**Payhip Affiliates**, **hub unificado Stripe + Payhip** e **Gumroad Affiliates**). Cada pedido é atribuído e liquidado em uma única via autorizada (Stripe e Payhip: atribuição 30 dias último clique e pagamento manual Net-30 via PayPal pelo Fornecedor; Gumroad: rastreamento e pagamento direto pelo Gumroad conforme seus termos nativos).
 
 ## 4. ¿Por qué Windows puede mostrar aviso de editor desconocido? / Why might Windows show an unknown publisher warning?
 - **ES:** Los binarios actuales están en estado Authenticode `NotSigned`. Para clientes corporativos se recomienda comprobar el hash SHA-256 oficial antes de la instalación; no ocultamos esta condición técnica.
