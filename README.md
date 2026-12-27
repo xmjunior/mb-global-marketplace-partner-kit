@@ -6,8 +6,8 @@
 > - **Commission:** **30% standard** on eligible net collected sales (excluding VAT/taxes, less refunds, cancellations and chargebacks).
 > - **Cost to join:** **€0** (no upfront investment).
 > - **Onboarding:** **Self-service online application without mandatory meetings.** Every request undergoes **manual approval** (no automatic approval, no guaranteed earnings, no self-purchases).
-> - **Payouts:** Net-30 via PayPal (manual payout after delivery/order verification).
-> - **Attribution:** Independent per platform (zero double commissions): **Payhip Affiliates** (30-day last-click cookie), **Stripe hub** (`client_reference_id`, 30-day last-click), **Gumroad Affiliates** (native Gumroad tracking).
+> - **Payouts & Settlement (channel-specific):** **Stripe & Payhip:** **Net-30 via PayPal** paid manually by Mario Belmonte Consulting Group after payment confirmation, delivery verification and refund/chargeback deductions (Payhip does not pay directly). **Gumroad:** **paid directly by Gumroad** under Gumroad's native payout schedule and terms (NOT Net-30 PayPal by Vendor).
+> - **Attribution:** Independent per platform across all 4 authorized suites (zero double commissions): **Stripe hub** (`?ref=` -> `mb_aff_ref` 30-day last-click -> `client_reference_id`), **Payhip Affiliates** (30-day last-click cookie, monthly report reconciliation), **Gumroad Affiliates** (native Gumroad tracking).
 > - **Official Contact:** `mario@mariobelmonte.es`
 
 ## Quick Self-Service Signup Links (No Meeting Required)
@@ -40,5 +40,5 @@
 
 ---
 
-*Resumen ES:* Kit internacional oficial para afiliados y colaboradores comerciales. Comisión estándar **30 %** sobre ventas netas elegibles, alta gratuita y autónoma sin reunión, aprobación manual y pago manual Net-30 vía PayPal.
-*Resumo PT-BR:* Kit internacional oficial para afiliados e parceiros comerciais. Comissão padrão de **30 %** sobre vendas líquidas elegíveis, cadastro gratuito e autônomo sem reunião, aprovação manual e pagamento manual Net-30 via PayPal.
+*Resumen ES:* Kit internacional oficial para afiliados y colaboradores comerciales. Comisión estándar **30 %** sobre ventas netas elegibles, alta gratuita y autónoma sin reunión, aprobación manual y liquidación diferenciada por canal (Stripe y Payhip: Net-30 vía PayPal por el Proveedor; Gumroad: pago directo por Gumroad).
+*Resumo PT-BR:* Kit internacional oficial para afiliados e parceiros comerciais. Comissão padrão de **30 %** sobre vendas líquidas elegíveis, cadastro gratuito e autônomo sem reunião, aprovação manual e liquidação diferenciada por canal (Stripe e Payhip: Net-30 via PayPal pelo Fornecedor; Gumroad: pagamento direto pelo Gumroad).
