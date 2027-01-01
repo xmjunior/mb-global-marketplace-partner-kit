@@ -31,3 +31,10 @@
 - **ES:** Estación de escritorio para Windows x64 para preparación documental de diligencia debida EUDR (Reglamento UE de Deforestación): validación de polígonos GeoJSON, circuito de riesgo y generación estructurada de paquetes DDS (no sustituye dictamen legal formal).
 - **PT-BR:** Estação desktop para Windows x64 para preparação documental de devida diligência EUDR (Regulamento UE de Desmatamento): validação de polígonos GeoJSON, circuito de risco e pacotes DDS estruturados (não substitui parecer jurídico formal).
 - **Ideal para:** exportadores/importadores de café, cacao, soja, madera, caucho, aceite de palma y ganado (especialmente Brasil, LatAm y UE) y consultoras ESG.
+
+## 5. MB Global Autopublisher `2.4.0` (Windows / macOS / Linux, Python 3.11+)
+- **Precios (Payhip `fug40` — Track B):** Pilot 30d €79 · Professional €189 · Business €349 · Enterprise €890 · White Label €1,900 | **Comisión estándar 30 %:** €23.70 – €570 por venta neta elegible (Stripe/Payhip = Net-30 PayPal por el Proveedor; Gumroad = pago nativo directo de Gumroad, pendiente para Autopublisher). *Stripe y Gumroad pendientes de activación.*
+- **EN:** Local desktop tool to publish and manage marketplace and business directory listings from one control center, with duplicate prevention, persistent queues, human-in-the-loop inbox, 23-step installation self-test, and Ed25519 offline licensing (`MBAP3`).
+- **ES:** Herramienta local para publicar y mantener listados en marketplaces y directorios empresariales desde un solo panel, con control de duplicados, colas persistentes, bandeja humana, autoprueba de 23 pasos y licencia offline Ed25519 (`MBAP3`).
+- **PT-BR:** Ferramenta local para publicar e gerenciar listagens em marketplaces e diretórios empresariais em um único painel, com controle de duplicidades, filas persistentes, caixa humana, autoteste de 23 etapas e licença offline Ed25519 (`MBAP3`).
+- **Ideal para:** editores de software B2B, agencias digitales, SaaS independientes y consultoras que gestionan presencia en múltiples directorios.

@@ -17,19 +17,21 @@
 | **Payhip Affiliates** | <https://payhip.com/auth/register/af6b27c033afcc3> | 30% net |
 | **Gumroad Affiliates** | <https://mariobloom03.gumroad.com/affiliates> | 30% net (all 4 products) |
 
-## Official Commercial Portfolio (4 Authorized Windows x64 Enterprise Suites)
+## Official Commercial Portfolio (5 Authorized Enterprise Products)
 | Product | Version | Price Range (EUR) | 30% Net Commission / Sale | Catalog & Checkout |
 |---|---|---|---|---|
 | **QuoteTrace Forge Enterprise** | `8.0.0` | €2,500 – €28,000 | **€750 – €8,400** | [Portal](https://mb-global-marketplace-commercial.pages.dev/?lang=en) · [Payhip](https://payhip.com/b/9qcKb) · [Gumroad](https://mariobloom03.gumroad.com/l/fkfzn) |
 | **AccessTrace Forge Enterprise** | `3.0.0` | €499 – €9,900 | **€149.70 – €2,970** | [Portal](https://mb-global-marketplace-commercial.pages.dev/?lang=en) · [Payhip](https://payhip.com/b/u1spQ) · [Gumroad](https://mariobloom03.gumroad.com/l/mobkg) |
 | **AEGIS INFINITY Defense Enterprise** | `2.1.0` | €3,000 – €34,000 | **€900 – €10,200** | [Portal](https://mb-global-marketplace-commercial.pages.dev/?lang=en) · [Payhip](https://payhip.com/b/4eAiM) · [Gumroad](https://mariobloom03.gumroad.com/l/vmihwg) |
 | **EUDR Express Enterprise** | `4.0.0` | €2,000 – €24,000 | **€600 – €7,200** | [Portal](https://mb-global-marketplace-commercial.pages.dev/?lang=en) · [Payhip](https://payhip.com/b/E4ILh) · [Gumroad](https://mariobloom03.gumroad.com/l/moejty) |
+| **MB Global Autopublisher** | `2.4.0` | €79 – €1,900 | **€23.70 – €570** | [Portal](https://mb-global-marketplace-commercial.pages.dev/producto-autopublisher.html) · [Payhip](https://payhip.com/b/fug40) *(Stripe/Gumroad pending)* |
 
-*Detailed EUR tiers (all 20 modalities):*
+*Detailed EUR tiers (all 25 modalities):*
 - **QuoteTrace Forge 8.0.0:** Pilot 30d €2,500 · Professional €2,900 · Business €6,900 · Enterprise €18,500 · White Label €28,000
 - **AccessTrace Forge 3.0.0:** Pilot 30d €950 · Professional €499 · Business €1,490 · Enterprise €4,900 · White Label €9,900
 - **AEGIS INFINITY Defense 2.1.0:** Pilot 30d €3,000 · Professional €3,900 · Business €8,900 · Enterprise €24,000 · White Label €34,000
 - **EUDR Express 4.0.0:** Pilot 30d €2,000 · Professional €2,400 · Business €5,900 · Enterprise €15,500 · White Label €24,000
+- **MB Global Autopublisher 2.4.0 (Payhip `fug40`, Track B):** Pilot 30d €79 · Professional €189 · Business €349 · Enterprise €890 · White Label €1,900 *(Win/macOS/Linux, Python 3.11+)*
 
 ## Kit Contents
 1. [`01_ARGUMENTARIOS_PRODUCTO_ES_EN_PT.md`](./01_ARGUMENTARIOS_PRODUCTO_ES_EN_PT.md) — Concise value propositions & honest boundaries (ES / EN / PT-BR)
