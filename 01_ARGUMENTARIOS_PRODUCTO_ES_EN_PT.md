@@ -1,6 +1,6 @@
 # 01 — Argumentarios Comerciales por Producto (ES / EN / PT-BR)
 
-> **Regla editorial:** usar exclusivamente hechos verificables. Prohibido prometer ahorros garantizados, certificación legal automática o ganancias garantizadas de afiliación.
+> **Regla editorial:** usar exclusivamente hechos verificables (5 productos autorizados, €79–€34,000, comisión estándar **30 %** sobre ventas netas elegibles **cerradas autónomamente por el afiliado**). Prohibido prometer ahorros garantizados, certificación legal automática, aprobación automática o ganancias garantizadas.
 
 ---
 
