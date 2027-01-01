@@ -25,7 +25,12 @@
 - **EN:** Offline cryptographically signed **Ed25519** license, issued automatically upon verified payment confirmation. Affiliates cannot issue licenses or contractually represent the vendor.
 - **PT-BR:** Licença offline assinada criptograficamente com **Ed25519**, emitida automaticamente após confirmação efetiva do pagamento. Afiliados não emitem licenças nem representam contratualmente o fornecedor.
 
-## 6. ¿Qué ocurre con devoluciones y chargebacks? / Refunds & chargebacks?
+## 6. ¿Qué productos y ventas generan comisión? / Which products and sales qualify?
+- **ES:** Los **5 productos autorizados** (`€79–€34.000`, incl. `MB Global Autopublisher 2.4.0`) generan un **30 % estándar** sobre ventas netas elegibles **cerradas autónomamente por el afiliado** (sin IVA, menos devoluciones/contracargos).
+- **EN:** All **5 authorized products** (`€79–€34,000`, incl. `MB Global Autopublisher 2.4.0`) earn **30% standard** on eligible net collected sales **closed autonomously by the affiliate** (excl. VAT, less refunds/chargebacks).
+- **PT-BR:** Os **5 produtos autorizados** (`€79–€34.000`, incl. `MB Global Autopublisher 2.4.0`) geram **30 % padrão** sobre vendas líquidas elegíveis **fechadas autonomamente pelo afiliado** (sem IVA, descontados reembolsos/estornos).
+
+## 7. ¿Qué ocurre con devoluciones y chargebacks? / Refunds & chargebacks?
 - **ES:** La comisión se calcula exclusivamente sobre ventas netas cobradas (sin IVA); devoluciones, cancelaciones y contracargos se descuentan antes de liquidar.
 - **EN:** Commissions are calculated strictly on eligible net collected sales (excl. VAT); refunds, cancellations, and chargebacks are deducted prior to settlement.
 - **PT-BR:** Comissões são calculadas exclusivamente sobre vendas líquidas recebidas (sem IVA); reembolsos, cancelamentos e estornos são descontados antes da liquidação.
