@@ -7,7 +7,7 @@
 > - **Cost to join:** **€0** (no upfront investment).
 > - **Onboarding:** **Self-service online application without mandatory meetings.** Every request undergoes **manual approval** (no automatic approval, no guaranteed earnings, no self-purchases).
 > - **Payouts & Settlement (channel-specific):** **Stripe & Payhip:** **Net-30 via PayPal** paid manually by Mario Belmonte Consulting Group after payment confirmation, delivery verification and refund/chargeback deductions (Payhip does not pay directly). **Gumroad:** **paid directly by Gumroad** under Gumroad's native payout schedule and terms (NOT Net-30 PayPal by Vendor).
-> - **Attribution:** Independent per platform across all 5 authorized products (zero double commissions): **Stripe hub** (`?ref=` -> `mb_aff_ref` 30-day last-click -> `client_reference_id`, 25 tiers), **Payhip Affiliates** (30-day last-click cookie, monthly report reconciliation), **Gumroad Affiliates** (native Gumroad tracking, 4 Windows suites / 20 tiers).
+> - **Attribution:** Independent per platform across all 5 authorized products (zero double commissions): **Stripe hub** (`?ref=` -> `mb_aff_ref` 30-day last-click -> `client_reference_id`, 25 tiers), **Payhip Affiliates** (30-day last-click cookie, monthly report reconciliation, 25 tiers), **Gumroad Affiliates** (native Gumroad tracking, all 5 products / 25 tiers including `duabo`).
 > - **Official Contact:** `mario@mariobelmonte.es`
 
 ## Quick Self-Service Signup Links (No Meeting Required)
@@ -24,14 +24,14 @@
 | **AccessTrace Forge Enterprise** | `3.0.0` | €499 – €9,900 | **€149.70 – €2,970** | [Portal](https://mb-global-marketplace-commercial.pages.dev/?lang=en) · [Payhip](https://payhip.com/b/u1spQ) · [Gumroad](https://mariobloom03.gumroad.com/l/mobkg) |
 | **AEGIS INFINITY Defense Enterprise** | `2.1.0` | €3,000 – €34,000 | **€900 – €10,200** | [Portal](https://mb-global-marketplace-commercial.pages.dev/?lang=en) · [Payhip](https://payhip.com/b/4eAiM) · [Gumroad](https://mariobloom03.gumroad.com/l/vmihwg) |
 | **EUDR Express Enterprise** | `4.0.0` | €2,000 – €24,000 | **€600 – €7,200** | [Portal](https://mb-global-marketplace-commercial.pages.dev/?lang=en) · [Payhip](https://payhip.com/b/E4ILh) · [Gumroad](https://mariobloom03.gumroad.com/l/moejty) |
-| **MB Global Autopublisher** | `2.4.0` | €79 – €1,900 | **€23.70 – €570** | [Portal](https://mb-global-marketplace-commercial.pages.dev/producto-autopublisher.html) · [Stripe (5 tiers)](https://buy.stripe.com/00w5kDgBQ31OegV1IP6Ri0u) · [Payhip Vía A](https://payhip.com/b/XB1LH) *(Gumroad pending)* |
+| **MB Global Autopublisher** | `2.4.0` | €79 – €1,900 | **€23.70 – €570** | [Portal](https://mb-global-marketplace-commercial.pages.dev/producto-autopublisher.html) · [Stripe (5 tiers)](https://buy.stripe.com/00w5kDgBQ31OegV1IP6Ri0u) · [Payhip Vía A](https://payhip.com/b/XB1LH) · [Gumroad](https://mariobloom03.gumroad.com/l/duabo) |
 
 *Detailed EUR tiers (all 25 modalities):*
 - **QuoteTrace Forge 8.0.0:** Pilot 30d €2,500 · Professional €2,900 · Business €6,900 · Enterprise €18,500 · White Label €28,000
 - **AccessTrace Forge 3.0.0:** Pilot 30d €950 · Professional €499 · Business €1,490 · Enterprise €4,900 · White Label €9,900
 - **AEGIS INFINITY Defense 2.1.0:** Pilot 30d €3,000 · Professional €3,900 · Business €8,900 · Enterprise €24,000 · White Label €34,000
 - **EUDR Express 4.0.0:** Pilot 30d €2,000 · Professional €2,400 · Business €5,900 · Enterprise €15,500 · White Label €24,000
-- **MB Global Autopublisher 2.4.0 (Stripe Track A + Payhip Vía A single-price listings `XB1LH`/`U87xg`/`1AnRW`/`u6CgH`/`Y6dks`, Track B):** Pilot 30d €79 (`XB1LH` / [Stripe](https://buy.stripe.com/00w5kDgBQ31OegV1IP6Ri0u)) · Professional €189 (`U87xg` / [Stripe](https://buy.stripe.com/8x24gz0CS1XK6Otbjp6Ri0v)) · Business €349 (`1AnRW` / [Stripe](https://buy.stripe.com/eVq6oH5XcgSE8WBcnt6Ri0w)) · Enterprise €890 (`u6CgH` / [Stripe](https://buy.stripe.com/14A00j99o7i4gp3cnt6Ri0x)) · White Label €1,900 (`Y6dks` / [Stripe](https://buy.stripe.com/dRm7sLads0TG8WB1IP6Ri0y)) *(Win/macOS/Linux, Python 3.11+; Gumroad pending)*
+- **MB Global Autopublisher 2.4.0 (Stripe Track A + Payhip Vía A `XB1LH`/`U87xg`/`1AnRW`/`u6CgH`/`Y6dks` Track B + Gumroad `duabo` Track C):** Pilot 30d €79 (`XB1LH` / [Stripe](https://buy.stripe.com/00w5kDgBQ31OegV1IP6Ri0u)) · Professional €189 (`U87xg` / [Stripe](https://buy.stripe.com/8x24gz0CS1XK6Otbjp6Ri0v)) · Business €349 (`1AnRW` / [Stripe](https://buy.stripe.com/eVq6oH5XcgSE8WBcnt6Ri0w)) · Enterprise €890 (`u6CgH` / [Stripe](https://buy.stripe.com/14A00j99o7i4gp3cnt6Ri0x)) · White Label €1,900 (`Y6dks` / [Stripe](https://buy.stripe.com/dRm7sLads0TG8WB1IP6Ri0y)) *(Win/macOS/Linux, Python 3.11+; [Gumroad `duabo`](https://mariobloom03.gumroad.com/l/duabo))*
 
 ## Kit Contents
 1. [`01_ARGUMENTARIOS_PRODUCTO_ES_EN_PT.md`](./01_ARGUMENTARIOS_PRODUCTO_ES_EN_PT.md) — Concise value propositions & honest boundaries (ES / EN / PT-BR)
