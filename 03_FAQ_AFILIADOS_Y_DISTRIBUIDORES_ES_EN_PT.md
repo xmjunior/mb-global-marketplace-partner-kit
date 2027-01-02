@@ -26,9 +26,9 @@
 - **PT-BR:** Licença offline assinada criptograficamente com **Ed25519**, emitida automaticamente após confirmação efetiva do pagamento. Afiliados não emitem licenças nem representam contratualmente o fornecedor.
 
 ## 6. ¿Qué productos y ventas generan comisión? / Which products and sales qualify?
-- **ES:** Los **5 productos autorizados** (`€79–€34.000`, incl. `MB Global Autopublisher 2.4.0`) generan un **30 % estándar** sobre ventas netas elegibles **cerradas autónomamente por el afiliado** (sin IVA, menos devoluciones/contracargos).
-- **EN:** All **5 authorized products** (`€79–€34,000`, incl. `MB Global Autopublisher 2.4.0`) earn **30% standard** on eligible net collected sales **closed autonomously by the affiliate** (excl. VAT, less refunds/chargebacks).
-- **PT-BR:** Os **5 produtos autorizados** (`€79–€34.000`, incl. `MB Global Autopublisher 2.4.0`) geram **30 % padrão** sobre vendas líquidas elegíveis **fechadas autonomamente pelo afiliado** (sem IVA, descontados reembolsos/estornos).
+- **ES:** Los **5 productos autorizados** (`€79–€34.000`, incl. `MB Global Autopublisher 2.5.0`) generan un **30 % estándar** sobre ventas netas elegibles **cerradas autónomamente por el afiliado** (sin IVA, menos devoluciones/contracargos).
+- **EN:** All **5 authorized products** (`€79–€34,000`, incl. `MB Global Autopublisher 2.5.0`) earn **30% standard** on eligible net collected sales **closed autonomously by the affiliate** (excl. VAT, less refunds/chargebacks).
+- **PT-BR:** Os **5 produtos autorizados** (`€79–€34.000`, incl. `MB Global Autopublisher 2.5.0`) geram **30 % padrão** sobre vendas líquidas elegíveis **fechadas autonomamente pelo afiliado** (sem IVA, descontados reembolsos/estornos).
 
 ## 7. ¿Qué ocurre con devoluciones y chargebacks? / Refunds & chargebacks?
 - **ES:** La comisión se calcula exclusivamente sobre ventas netas cobradas (sin IVA); devoluciones, cancelaciones y contracargos se descuentan antes de liquidar.

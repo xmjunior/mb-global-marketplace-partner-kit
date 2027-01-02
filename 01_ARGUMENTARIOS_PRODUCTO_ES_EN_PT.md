@@ -32,7 +32,7 @@
 - **PT-BR:** Estação desktop para Windows x64 para preparação documental de devida diligência EUDR (Regulamento UE de Desmatamento): validação de polígonos GeoJSON, circuito de risco e pacotes DDS estruturados (não substitui parecer jurídico formal).
 - **Ideal para:** exportadores/importadores de café, cacao, soja, madera, caucho, aceite de palma y ganado (especialmente Brasil, LatAm y UE) y consultoras ESG.
 
-## 5. MB Global Autopublisher `2.4.0` (Windows / macOS / Linux, Python 3.11+)
+## 5. MB Global Autopublisher `2.5.0` (Windows / macOS / Linux, Python 3.11+)
 - **Precios (Stripe Track A + Payhip Vía A: `XB1LH` / `U87xg` / `1AnRW` / `u6CgH` / `Y6dks` Track B + Gumroad `duabo` Track C):** Pilot 30d €79 · Professional €189 · Business €349 · Enterprise €890 · White Label €1,900 | **Comisión estándar 30 %:** €23.70 – €570 por venta neta elegible (Stripe/Payhip = Net-30 PayPal por el Proveedor; Gumroad `duabo` = pago nativo directo de Gumroad).
 - **EN:** Local desktop tool to publish and manage marketplace and business directory listings from one control center, with duplicate prevention, persistent queues, human-in-the-loop inbox, 23-step installation self-test, and Ed25519 offline licensing (`MBAP3`).
 - **ES:** Herramienta local para publicar y mantener listados en marketplaces y directorios empresariales desde un solo panel, con control de duplicados, colas persistentes, bandeja humana, autoprueba de 23 pasos y licencia offline Ed25519 (`MBAP3`).

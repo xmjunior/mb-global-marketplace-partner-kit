@@ -5,10 +5,10 @@
 |---|---|---|
 | **Residencia de datos** | Procesamiento local en equipo/entorno del cliente | Subida obligatoria a servidores de terceros |
 | **Dependencia de red para licenciar** | Licencia offline firmada **Ed25519** | Suele requerir validación online continua |
-| **Modelo de compra** | Pago por modalidad definida (**`€79–€34,000`**; `MB Global Autopublisher 2.4.0` desde `€79`) | Suscripción mensual/anual por asiento |
+| **Modelo de compra** | Pago por modalidad definida (**`€79–€34,000`**; `MB Global Autopublisher 2.5.0` desde `€79`) | Suscripción mensual/anual por asiento |
 | **Muestras públicas previas** | **21 archivos PDF/XLSX reales** en ES/EN/PT-BR | Suele requerir demo comercial |
 | **Firma Authenticode** | Actualmente `NotSigned` (transparente) | Variable según proveedor |
-| **Verificación técnica `AP 2.4.0`** | Autoprueba local de 23 pasos y licencia offline `MBAP3` Ed25519 (Python 3.11+) | Dependiente de cuenta cloud |
+| **Verificación técnica `AP 2.5.0`** | Autoprueba local de 23 pasos y licencia offline `MBAP3` Ed25519 (Python 3.11+) | Dependiente de cuenta cloud |
 
 ## 2. Casos Demostrativos Públicos (`CASO DEMOSTRATIVO` — datos ilustrativos, no clientes reales)
 Todos los enlaces apuntan a muestras públicas alojadas en `https://mb-global-marketplace-commercial.pages.dev/assets/samples/`:
